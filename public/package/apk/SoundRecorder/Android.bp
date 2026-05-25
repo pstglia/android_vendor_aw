@@ -1,5 +1,0 @@
-android_app {
-    name: "SoundRecorder",
-    srcs: ["**/*.java"],
-    platform_apis: true,
-}
