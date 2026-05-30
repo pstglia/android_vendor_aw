@@ -1,5 +1,0 @@
-cc_prebuilt_binary {
-    name: "usb_modeswitch",
-    srcs: ["config/radio_monitor/usb_modeswitch"],
-    vendor: true,
-}

@@ -2,13 +2,7 @@ $(call inherit-product-if-exists, vendor/aw/homlet/hardware/input/multi_ir/multi
 #app
 PRODUCT_PACKAGES += \
     privapp-vendor-permissions \
-    MiracastReceiver \
     provision-permissions \
-
-PRODUCT_PACKAGES += \
-    LiveTv \
-    TvProvider \
-    tv_input.default
 
 #service
 PRODUCT_PACKAGES += \
